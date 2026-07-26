@@ -1,0 +1,25 @@
+Replay Friend Sharing: Players can now access and watch their friends' replays for all eligible modes (Competitive, Unrated, Swiftplay, Premier, Custom) directly from the friend's Career page. Replays for Custom games are only available when the lobby owner enables recording in the Custom options menu before the game starts, and recording must be enabled again for each new game.
+
+Esports - Masters London Pick'Ems: Pick'Ems return for Masters London starting May 27 PT, available in-client and on the web. For the Swiss Stage, players predict who will advance from the 8-team Swiss Groups, with bonus points for predicting a team that advances flawlessly with a 2-0 record. An exclusive title is earned just for playing, with additional prizes depending on performance against other players.
+
+Skirmish - Ascension: All selectable Agents are available for both 1v1 and 2v2 modes even if you do not have them unlocked.
+
+Skirmish - New Maps: Added Skirmish Maps D and E, available in all queues and customs. Both feature ramps for more peek angle variety.
+
+Bug Fix - Miks: Fixed a bug where Miks's M-Pulse healing would persist briefly on enemies after they exit its range.
+
+Bug Fix - Miks: Fixed a bug where Miks's M-Pulse could cancel other ability and weapon equip animations.
+
+Bug Fix - Miks: Fixed a bug where spamming alt-fire with Miks's M-Pulse could cause it to be used in the wrong form.
+
+Bug Fix - Harbor: Fixed a bug where Harbor's Reckoning could disappear early if the player spammed the cast button.
+
+Bug Fix - Gameplay: Fixed a bug that allowed players to inadvertently kill enemies from spawn during the buy phase. This fix was rolled out with a patch redeploy during 12.09.
+
+Bug Fix - Skirmish 2v2: Fixed a bug where the timer was stuck at 0.5 seconds in overtime.
+
+Bug Fix - Store: Fixed an issue where bundle details were not displayed on the confirmation page when purchasing VCT bundles.
+
+PC Only - Premier Schedule: V26A3 Contender and Invite Division playoffs now take place across multiple days, with the first round on June 20 and advancing teams returning June 21 for their next matchup.
+
+Console Only - Bug Fix - Store: Fixed a clipping issue when confirming a gun buddy purchase from the battlepass.

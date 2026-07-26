@@ -1,0 +1,69 @@
+Iso - Double Tap: The speed of equipping your weapon after unequipping Double Tap is now instant.
+
+Yoru - Gatecrash: Active Beacon Duration increased from 15s to 20s.
+
+Yoru - Fakeout: Clones from Fakeout will now hold Yoru's last equipped weapon, instead of defaulting to his strongest weapon.
+
+Outlaw: Recovery from 0.1 to 0.15 after first shot.
+
+Outlaw: Spread from 0 to 2.25 after first shot.
+
+Outlaw: Recoil from 0 to 4.0 after first shot.
+
+Rank Manipulation Penalties: New tools better detect rank manipulation in VALORANT. Riot will begin issuing penalties for confirmed rank manipulation, which may include account suspensions, rank reversions, and ranked reward reversions. Players will receive reporter and bystander feedback in game when a player in their matches is penalized.
+
+Bug Fix - Astra: Fixed an issue where Astra's ability cooldown timer could sometimes remain visible after the ability had already been used.
+
+Bug Fix - Clove: Fixed an issue where Clove could gain an extra charge of Ruse during the Buy Phase by purchasing and reselling ability charges.
+
+Bug Fix - Cypher: Fixed an issue where Cyber Cage could incorrectly block line-of-sight interactions above the ability's visual effects.
+
+Bug Fix - Cypher: Fixed an issue where Cyber Cage's trajectory indicator would not appear when throwing the ability into locations outside of Cypher's line of sight.
+
+Bug Fix - Cypher: Fixed an issue where Cyber Cage would sometimes fail to play an audio cue when enemies entered through the lower portion of the cage.
+
+Bug Fix - Cypher: Fixed an issue where certain Spycam voice lines would not play correctly during specific actions.
+
+Bug Fix - Deadlock: Fixed an issue where GravNet's third-person visual effects could disappear after a player disconnected and reconnected to the match.
+
+Bug Fix - Gekko: Fixed an issue where Nearsight visual effects on some controllable creatures could persist after they had been destroyed by an enemy.
+
+Bug Fix - Iso: Fixed an issue where Double Tap could incorrectly prevent the first instance of fall damage.
+
+Bug Fix - Jett: Fixed an issue where Cloudburst could be activated during Updraft and Tailwind animations when multiple abilities were bound to the same key.
+
+Bug Fix - Jett: Fixed an inconsistency where Jett could not pick up the Spike or weapons during Tailwind.
+
+Bug Fix - KAY/O: Fixed an issue where FLASH/drive was missing part of its visual effects.
+
+Bug Fix - KAY/O: Fixed an issue that could cause an animation skip when equipping FLASH/drive.
+
+Bug Fix - Killjoy: Fixed an issue on Split where Killjoy's Alarmbot could interact with players through certain wooden covers.
+
+Bug Fix - Miks: Fixed an issue where Miks could gain an extra charge of Waveform during the Buy Phase by purchasing and reselling ability charges.
+
+Bug Fix - Neon: Fixed an issue where Neon could be unable to pick up the Spike while sliding over it.
+
+Bug Fix - Reyna: Fixed an issue where Dismiss could occasionally leave Reyna unable to equip a weapon.
+
+Bug Fix - Reyna: Fixed an issue on Abyss where Leer could apply its blind effect in unintended locations near A Main.
+
+Bug Fix - Sage: Fixed an issue where players revived by Sage inside Viper's Pit or Poison Cloud would not correctly receive the nearsighted debuff.
+
+Bug Fix - Skye: Fixed an issue where Skye could gain an extra charge of Guiding Light during the Buy Phase by purchasing and reselling ability charges.
+
+Bug Fix - Skye: Fixed an issue where Nearsight visual effects on some controllable creatures could persist after they had been destroyed by an enemy.
+
+Bug Fix - Viper: Fixed an issue where players using controllable abilities could briefly see through Viper's Pit.
+
+Bug Fix - Veto: Fixed an issue where the Evolution voice filter could persist on certain voice lines for the remainder of the match after activating the Ultimate.
+
+Bug Fix - Yoru: Fixed an issue that allowed Yoru to gain unintended movement speed while in Dimensional Drift when interacting with Flex/Totems.
+
+Bug Fix - Split: Fixed an issue where certain wall-based abilities could be cut off when used in the middle of B Garage.
+
+Bug Fix - Summit: Fixed an issue where Iso could survive the falling door crush.
+
+Bug Fix - Summit: Fixed an issue where Waylay could reach unintended locations using Refract and Lightspeed.
+
+Bug Fix - General: Fixed a cosmetic issue where Packets Received/Sent Rate graphs showed incorrect values when the game is running at extremely high framerates.

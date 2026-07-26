@@ -1,0 +1,33 @@
+My VALORANT Card: My VALORANT Card is now live. Players can create a personalized VALORANT card to flex their skill, highlight their personality, and find new teammates based on rank, roles to fill, or vibes. Cards can be created and shared at mycard.playvalorant.com.
+
+Bug Fix - Agents: Fixed a bug where Agents would frequently repeat the spike pick up line when dropped on the zipline in Fracture.
+
+Bug Fix - Skye, Neon, Fade: Fixed a bug where in left-handed mode the HUD VFX for Skye, Neon, and Fade would sometimes appear shifted into the middle of the screen.
+
+Bug Fix - Miks: Fixed a bug where Miks was getting assists for healing uninjured allies with M-Pulse.
+
+Bug Fix - Miks: Fixed a bug where Miks' M-Pulse could not be toggled after quickly swapping between abilities.
+
+Bug Fix - Viper: Fixed a bug where Viper's Pit was getting stuck unable to expand in a few specific spots.
+
+Bug Fix - Sage: Fixed a bug where Sage's Healing Orb was not usable during the buy phase.
+
+Bug Fix - Clove: Fixed a bug where Clove's Not Dead Yet first person and third person SFX were not playing when the ability was available and when the ability timed out.
+
+Bug Fix - Raze: Fixed an issue where Raze's Blast Pack wasn't dealing damage to destructible enemy abilities.
+
+Bug Fix - Gekko: Fixed an issue where Gekko's reclaimable ability globules would disappear after using Thrash.
+
+Bug Fix - Breeze: Fixed a bug on Breeze that allowed multiple Agent abilities to lock onto enemies who were out of sight behind the large boxes on A Main.
+
+Bug Fix - Store: Fixed an overlap issue on buy button prompts in Arabic while previewing bundles.
+
+PC Only - Premier Schedule: V26A3 Contender and Invite Division playoffs now take place across multiple days, with the first round on June 20 and advancing teams returning June 21 for their next matchup.
+
+PC Only - Bug Fix - Premier: Fixed a bug where Premier team tags would not show up in the Buy menu during pre-round phase.
+
+PC Only - Bug Fix - Premier: Added clearer error messaging during the Create Team flow when a name and tag is already taken.
+
+Console Only - Judge: Minimum spread increased from 2.25 to 2.5. This change was made in Patch 12.09 for PC and is now being implemented for Console.
+
+Console Only - Bug Fix - Cypher: Fixed an issue where you couldn't see the Cypher camera model when placing the ability.

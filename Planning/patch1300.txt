@@ -1,0 +1,59 @@
+Cypher - Trapwire: Reduced windup from 0.9s to 0.7s.
+
+Killjoy - Turret: Rate of fire increased by 50%.
+
+Killjoy - Nanoswarm: Duration increased from 4s to 5s.
+
+Killjoy - Alarmbot: Movement speed increased by 50%.
+
+Veto - Interceptor: Reclaim cooldown reduced from 30s to 20s.
+
+Veto - Crosscut: Usable area increased from 24m to 30m. Arming time after placing reduced from 1.5s to 0.75s.
+
+Sage - Healing Orb: Self Heal-Over-Time increased from 50 to 100.
+
+Deadlock - GravNet: Cooldown reduced from 60s to 50s.
+
+Initiator Cooldowns: The signature ability cooldown of Sova, Fade, Skye, Breach, and KAY/O reduced from 60s to 50s.
+
+Gekko - Cooldowns: Ability cooldowns after reclaiming his buddies reduced from 20s to 15s.
+
+Omen - Shrouded Step: Updated enemy Shrouded Step audio to improve clarity in situations where you are within range of the ability but unable to hear it.
+
+Agent VO Updates: Added new Sage and Viper voice line interactions for the new map Summit, and new conversation lines between Miks and Gekko, and Jett and Phoenix. Removed a handful of lines that no longer meet quality standards across many agents.
+
+Client - Inbox: Inbox is now live in the VALORANT client, giving one place to revisit curated non-urgent notifications such as gifting updates, Premier updates, RR refund notifications, reporter feedback, and Act Introduction messages. Individual items can be deleted.
+
+Competitive - RR/MMR Adjustments: Adjusted Ranked Rating (RR) calculations so players feel less stuck when consistently winning matches.
+
+New Map - Summit: A 5v5 Spike mode map set in a Radiant training academy in the mountains of China, featuring three lanes and two sites with droppable walls that reshape the battlefield mid-round.
+
+Summit Launch Event: Summit is available in Competitive queue starting today. RR losses on Summit are 50% reduced for the first two weeks, while wins still grant 100% RR.
+
+Map Pool Updates: Summit and Sunset are IN the Competitive and Deathmatch queues. Fracture and Pearl are OUT of the Competitive and Deathmatch queues.
+
+New Mode - Retake: A fast 3v3 Spike mode built around post-plant action. The Spike is already planted at round start; one team holds while the other coordinates a retake under a timer. First team to 5 rounds wins. Uses no economy, with card-based loadouts, played on single sites from Ascent, Bind, Haven, Summit, and Sunset.
+
+New Queue - Summit Only: A Summit Only queue is available for 7 days, using the Swiftplay mode format.
+
+Weapon - Bandit Tuning: Recovery from 0.45 to 0.4. Tap efficiency from 3 to 4. Pitch recoil at max down from 4 to 3.
+
+Bug Fix - General: Fixed a bug where two different VOs could play when a player wins the round and game.
+
+Bug Fix - General: Fixed a bug where a spectator watching an ally who got an Ace or Clutch in the previous round could hear the pre-round commend VO become directional.
+
+Bug Fix - General: Fixed a bug where the bottom HUD color for Signature and Ultimate abilities would be incorrect after Side Swap or Overtime.
+
+Bug Fix - Harbor: Fixed a bug where Harbor's Reckoning debuff could linger briefly after the ability's VFX disappeared.
+
+Bug Fix - Killjoy: Fixed a bug where Killjoy's Nanoswarm cast VO line would not play.
+
+Bug Fix - Viper: Fixed a bug where Viper could crouch outside of Viper's Pit on Abyss without losing Smoke Integrity.
+
+Bug Fix - Viper: Fixed a bug where Viper's Pit could incorrectly spread through certain placements of Sage's Barrier Orb and Vyse's Shear, creating a divider inside the pit.
+
+Bug Fix - Viper: Fixed a bug where Viper's Pit VFX could fail to appear in Replays after scrubbing the timeline and switching to Free Cam.
+
+Bug Fix - Viper: Fixed a bug where Viper's Pit smoke could appear with artifacts or form incorrectly on Ascent, Abyss, Haven, Icebox, and Split.
+
+Competitive - Matchmaking: Made changes to matchmaking to ensure the average rank of each team is within 1 sub-tier, so opposing teams have closer average ranks more often.
