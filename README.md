@@ -66,7 +66,7 @@ are free and give the same result every time.
 ```bash
 python -m patch_oracle.classifier label    # Claude labels every change that has no label yet
 python -m patch_oracle.classifier train    # train both models on 90%, score them on the other 10%
-python -m patch_oracle.classifier tag      # tag every stored change
+python -m patch_oracle.classifier tag      # DistilBERT tags every change it was not trained on
 ```
 
 The labels in `eval/labels.jsonl` were written by an LLM (Claude), not by hand.

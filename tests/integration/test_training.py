@@ -48,3 +48,27 @@ def test_train_then_tag(tiny_model, db, monkeypatch):
     classifier.cmd_tag()
     assert read_changes()[0].tag in classifier.LABELS
     assert db.get()["metadatas"][0]["tag"] in classifier.LABELS
+
+
+def test_tag_only_uses_distilbert_on_unseen_changes(tiny_model, db, monkeypatch):
+    changes = [make_change(text=f"Cooldown is {i}s") for i in range(20)]
+    texts = [classifier.model_text(c) for c in changes]
+    labels = ["buff", "nerf"] * 10
+    write_jsonl(classifier.LABELS_FILE, [{"text": t, "label": n} for t, n in zip(texts, labels)])
+    classifier.cmd_train()
+
+    new = make_change(text="Damage increased by 3")
+    write_jsonl(config.CHANGES_FILE, [c.model_dump(mode="json") for c in [*changes, new]])
+    monkeypatch.setattr(store, "get_collection", lambda: db)
+    asked = []
+
+    def fake_predict(tokenizer, model, some):
+        asked.extend(some)
+        return ["other"] * len(some)
+
+    monkeypatch.setattr(classifier, "predict", fake_predict)
+    classifier.cmd_tag()
+
+    assert len(asked) == 3 and classifier.model_text(new) in asked  # 2 held back for testing, 1 new
+    tags = {classifier.model_text(c): c.tag for c in read_changes()}
+    assert all(tags[t] == ("other" if t in asked else n) for t, n in zip(texts, labels))

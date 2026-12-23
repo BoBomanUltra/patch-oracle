@@ -2,7 +2,7 @@
 
     python -m patch_oracle.classifier label     Claude labels every change that has no label yet
     python -m patch_oracle.classifier train     train on 90%, test on 10%, then save DistilBERT
-    python -m patch_oracle.classifier tag       tag every stored change
+    python -m patch_oracle.classifier tag       DistilBERT tags every change it was not trained on
 """
 
 import argparse
@@ -212,18 +212,25 @@ def cmd_train():
 
 
 def cmd_tag():
+    """Training examples keep the label Claude gave them. DistilBERT tags everything else."""
     from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
     from patch_oracle.store import get_collection, upsert_changes
 
     tokenizer = AutoTokenizer.from_pretrained(MODEL_DIR)
     model = AutoModelForSequenceClassification.from_pretrained(MODEL_DIR).to(pick_device())
+    train_texts, _, train_labels, _ = split(*read_labels())
+    known = dict(zip(train_texts, train_labels))
     changes = read_changes()
-    for change, tag in zip(changes, predict(tokenizer, model, [model_text(c) for c in changes])):
+    unseen = [c for c in changes if model_text(c) not in known]
+    for change in changes:
+        change.tag = known.get(model_text(change))
+    for change, tag in zip(unseen, predict(tokenizer, model, [model_text(c) for c in unseen])):
         change.tag = tag
     write_jsonl(config.CHANGES_FILE, [c.model_dump(mode="json") for c in changes])
     upsert_changes(get_collection(), changes)
-    print(f"tagged {len(changes)} changes")
+    by_claude = len(changes) - len(unseen)
+    print(f"tagged {len(changes)} changes: {by_claude} by Claude, {len(unseen)} by DistilBERT")
 
 
 def main():
