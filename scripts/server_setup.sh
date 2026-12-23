@@ -26,11 +26,7 @@ docker run --rm -v "$PWD/chroma_db_v2:/app/chroma_db_v2" -v "$PWD/data:/app/data
 docker build -t patch-oracle .   # again, now with the database inside
 
 echo "4/5 Adding the start and set-key commands"
-cat > /usr/local/bin/start-app <<'EOF'
-#!/usr/bin/env bash
-docker rm -f patch-oracle >/dev/null 2>&1 || true
-docker run -d --name patch-oracle --restart unless-stopped --env-file /etc/patch-oracle.env -p 80:8000 patch-oracle
-EOF
+install -m 755 scripts/start_app.sh /usr/local/bin/start-app
 cat > /usr/local/bin/set-key <<'EOF'
 #!/usr/bin/env bash
 # Saves the Claude API key where only root can read it, then restarts the app.
@@ -42,7 +38,7 @@ sed -i '/^ANTHROPIC_API_KEY=/d' /etc/patch-oracle.env
 echo "ANTHROPIC_API_KEY=$key" >> /etc/patch-oracle.env
 start-app >/dev/null && echo "Saved. The app restarts in about 30 seconds."
 EOF
-chmod 755 /usr/local/bin/start-app /usr/local/bin/set-key
+chmod 755 /usr/local/bin/set-key
 
 echo "5/5 Starting the app"
 start-app

@@ -89,7 +89,7 @@ git clone https://github.com/BoBomanUltra/patch-oracle /opt/patch-oracle
 /opt/patch-oracle/scripts/server_setup.sh
 ```
 
-That builds the image and the database, then starts the app on port 80. To add the Claude API key,
+That builds the image and the database, then starts the app behind Caddy, which adds HTTPS. To add the Claude API key,
 connect to the server and run `set-key`.
 
 ## Limits
