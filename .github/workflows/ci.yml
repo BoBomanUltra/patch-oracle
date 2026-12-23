@@ -19,7 +19,7 @@ jobs:
           cache-dependency-path: requirements*.txt
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -r requirements-dev.txt -r requirements-ml.txt
-      - run: ruff check patch_oracle eval tests
+      - run: ruff check patch_oracle eval scripts tests
       - run: playwright install --with-deps chromium
       - name: Unit, integration and end-to-end tests
         run: pytest --cov --cov-fail-under=90

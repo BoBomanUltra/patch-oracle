@@ -1,0 +1,517 @@
+{"id": "2.06-650a1ebc4c47", "tag": "bug fix"}
+{"id": "3.06-1c9c2ad15edd", "tag": "nerf"}
+{"id": "1.12-9104b44884f9", "tag": "other"}
+{"id": "12.02-c099638caf2f", "tag": "buff"}
+{"id": "8.02-4aa4177c32e1", "tag": "other"}
+{"id": "13.10-e55c31ecf085", "tag": "buff"}
+{"id": "1.09-123760dcf706", "tag": "bug fix"}
+{"id": "13.10-21ec3281a4da", "tag": "other"}
+{"id": "6.03-a4d945eaad0b", "tag": "nerf"}
+{"id": "13.01-74d6c6c8863b", "tag": "nerf"}
+{"id": "12.09-2e70ee421eaf", "tag": "nerf"}
+{"id": "10.04-8b8ccf442a6e", "tag": "nerf"}
+{"id": "11.10-b426661d6d1b", "tag": "bug fix"}
+{"id": "3.05-f5649942fc8d", "tag": "buff"}
+{"id": "5.03-e5aeb9c580b8", "tag": "nerf"}
+{"id": "3.05-1bc924e570aa", "tag": "other"}
+{"id": "1.03-2dcb2da3ea2c", "tag": "buff"}
+{"id": "1.00-fab57a0f01a0", "tag": "other"}
+{"id": "3.00-045559541df4", "tag": "bug fix"}
+{"id": "5.03-8f56350dc36f", "tag": "buff"}
+{"id": "3.03-9ec30b40eb73", "tag": "bug fix"}
+{"id": "0.47-b0111d1ff316", "tag": "nerf"}
+{"id": "0.47-c2cfe795d6bb", "tag": "other"}
+{"id": "10.06-d5b8e4deccc2", "tag": "buff"}
+{"id": "1.02-cd7ba1cc3bee", "tag": "nerf"}
+{"id": "11.10-3e65f0ae5028", "tag": "other"}
+{"id": "3.00-cd2b37881411", "tag": "buff"}
+{"id": "1.07-841352132662", "tag": "buff"}
+{"id": "7.08-498ff5e09ca1", "tag": "other"}
+{"id": "7.10-5c0de445eedb", "tag": "bug fix"}
+{"id": "9.11-4f68531fbd90", "tag": "other"}
+{"id": "2.03-a02c281666e8", "tag": "nerf"}
+{"id": "10.06-5c67339b5439", "tag": "buff"}
+{"id": "12.05-97b4d8edc62e", "tag": "bug fix"}
+{"id": "13.01-6f4170573e97", "tag": "buff"}
+{"id": "4.04-6de71c1d200c", "tag": "bug fix"}
+{"id": "3.00-750cc2aa4c62", "tag": "nerf"}
+{"id": "1.10-cd01220d11da", "tag": "bug fix"}
+{"id": "6.05-f8e113f3af1f", "tag": "bug fix"}
+{"id": "13.09-1ddbe0f8ef62", "tag": "other"}
+{"id": "10.10-9f85d5cbbad6", "tag": "other"}
+{"id": "11.00-b234cd6cbc6e", "tag": "buff"}
+{"id": "6.08-5f84a4175823", "tag": "buff"}
+{"id": "11.10-873367cc146d", "tag": "other"}
+{"id": "5.12-9090a540b48b", "tag": "other"}
+{"id": "9.02-98c66ce21458", "tag": "other"}
+{"id": "9.00-b79f8617cf7f", "tag": "other"}
+{"id": "0.50-439395b2a836", "tag": "buff"}
+{"id": "1.03-6923cdba4f12", "tag": "bug fix"}
+{"id": "1.09-ea84299e6078", "tag": "nerf"}
+{"id": "3.00-6041c7ba5e0f", "tag": "nerf"}
+{"id": "11.07b-1d88e0070763", "tag": "other"}
+{"id": "5.12-c0d578a11b3e", "tag": "nerf"}
+{"id": "7.04-82a2132616cf", "tag": "nerf"}
+{"id": "7.04-7f080070c95c", "tag": "nerf"}
+{"id": "4.09-a5cb48410955", "tag": "nerf"}
+{"id": "9.08-bb1ed69b7ccc", "tag": "nerf"}
+{"id": "3.00-66a48d0bf5e9", "tag": "buff"}
+{"id": "13.09-3adc227bf23d", "tag": "other"}
+{"id": "3.00-11925d938874", "tag": "nerf"}
+{"id": "11.00-8c6681039ace", "tag": "other"}
+{"id": "13.09-1741a7f8ac56", "tag": "other"}
+{"id": "13.09-917af48cbbfb", "tag": "nerf"}
+{"id": "8.04-0e747b57e1bb", "tag": "bug fix"}
+{"id": "13.09-3e7d4892d72a", "tag": "bug fix"}
+{"id": "6.03-2a516dfd9cb8", "tag": "nerf"}
+{"id": "13.09-e3fd418e05de", "tag": "other"}
+{"id": "3.00-ea837836e967", "tag": "nerf"}
+{"id": "10.04-7710df1d952f", "tag": "other"}
+{"id": "3.00-b75e85c582b0", "tag": "nerf"}
+{"id": "4.08-ee4e8b912982", "tag": "buff"}
+{"id": "3.04-660f50441032", "tag": "other"}
+{"id": "13.11-9ca06e8acd32", "tag": "other"}
+{"id": "13.10-1ef95ca0cd8f", "tag": "buff"}
+{"id": "13.10-345e1ad2c0e9", "tag": "buff"}
+{"id": "13.10-61f362d69c57", "tag": "bug fix"}
+{"id": "13.10-bb60a5778aca", "tag": "bug fix"}
+{"id": "13.09-7420dc344eca", "tag": "other"}
+{"id": "13.09-4623c10db399", "tag": "other"}
+{"id": "13.09-fda90be8cf2f", "tag": "other"}
+{"id": "13.09-40b5b2cc7559", "tag": "buff"}
+{"id": "13.08-64d33a56399d", "tag": "bug fix"}
+{"id": "13.08-b11116001116", "tag": "other"}
+{"id": "13.06-688bdcd92976", "tag": "other"}
+{"id": "13.06-6bcbc3cfab99", "tag": "other"}
+{"id": "13.06-5b153641fa82", "tag": "other"}
+{"id": "13.06-02192345de27", "tag": "other"}
+{"id": "13.06-a62a7e6b9dc3", "tag": "other"}
+{"id": "13.06-9b616e604d91", "tag": "other"}
+{"id": "13.06-39ba26c9e466", "tag": "other"}
+{"id": "13.06-da190994fba1", "tag": "other"}
+{"id": "13.05-1d8f7328d3b9", "tag": "other"}
+{"id": "13.02-bd438dcfa158", "tag": "other"}
+{"id": "13.02-f076af5d44c8", "tag": "bug fix"}
+{"id": "13.02-9e1f5d6193bc", "tag": "bug fix"}
+{"id": "13.02-f41864cb47db", "tag": "bug fix"}
+{"id": "13.02-a47138294370", "tag": "bug fix"}
+{"id": "13.01-0385944a0543", "tag": "bug fix"}
+{"id": "13.01-c058aad11859", "tag": "bug fix"}
+{"id": "13.01-f5df921b0468", "tag": "bug fix"}
+{"id": "13.00-ece9c22c1d5b", "tag": "buff"}
+{"id": "13.00-6db70a6602fc", "tag": "nerf"}
+{"id": "13.00-35baa964d876", "tag": "other"}
+{"id": "13.00-ee639f4e2265", "tag": "other"}
+{"id": "13.00-c3a9f211c6bc", "tag": "bug fix"}
+{"id": "12.10-56c941d30db7", "tag": "bug fix"}
+{"id": "12.09-48766ebdf408", "tag": "bug fix"}
+{"id": "12.09-e435d9e2420d", "tag": "nerf"}
+{"id": "12.09-2c3c98e7d7d2", "tag": "bug fix"}
+{"id": "12.09-5cc771750cc0", "tag": "other"}
+{"id": "12.08-fe228de5f51f", "tag": "other"}
+{"id": "12.08-eeb21f2367f4", "tag": "other"}
+{"id": "12.08-ecbc461ee11f", "tag": "other"}
+{"id": "12.08-5ba96265378e", "tag": "other"}
+{"id": "12.08-fd92f6cd9584", "tag": "other"}
+{"id": "12.08-86d5a56164c3", "tag": "other"}
+{"id": "12.07-435334b6232a", "tag": "bug fix"}
+{"id": "12.07-77ff95daddcc", "tag": "other"}
+{"id": "12.06-9c8fbdcf3ba5", "tag": "other"}
+{"id": "12.06-55842ac30ea2", "tag": "other"}
+{"id": "12.06-91d2947736a7", "tag": "bug fix"}
+{"id": "12.06-49340777f79d", "tag": "bug fix"}
+{"id": "12.06-f0936d686a75", "tag": "bug fix"}
+{"id": "12.06-3636ab1bd02f", "tag": "other"}
+{"id": "12.05-8eddf463163a", "tag": "other"}
+{"id": "12.05-f1b25121a1ed", "tag": "other"}
+{"id": "12.05-4b2dd2014a1f", "tag": "other"}
+{"id": "12.05-dda33076da79", "tag": "other"}
+{"id": "12.05-b9255789d76a", "tag": "other"}
+{"id": "12.05-e16de054754a", "tag": "other"}
+{"id": "12.05-8fc0568177ad", "tag": "other"}
+{"id": "12.05-c4a11d151a95", "tag": "other"}
+{"id": "12.05-46236cc5a8e0", "tag": "bug fix"}
+{"id": "12.04-101f12a5fa03", "tag": "bug fix"}
+{"id": "12.04-f0b224a922b2", "tag": "other"}
+{"id": "12.03-1a29c4baf610", "tag": "other"}
+{"id": "12.03-dd90c17c938e", "tag": "other"}
+{"id": "12.02-552982a7691b", "tag": "buff"}
+{"id": "12.02-686f3afe117e", "tag": "nerf"}
+{"id": "12.02-35e6a3be3025", "tag": "bug fix"}
+{"id": "12.01-e8d7a0cb3d4f", "tag": "bug fix"}
+{"id": "12.01-8fce72f0d9e2", "tag": "bug fix"}
+{"id": "12.01-b44ce07b6ad4", "tag": "bug fix"}
+{"id": "12.00-b33a4e80269b", "tag": "other"}
+{"id": "12.00-6c7c912903cf", "tag": "buff"}
+{"id": "12.00-c2a83a2a4fba", "tag": "nerf"}
+{"id": "12.00-7ce640db01c4", "tag": "buff"}
+{"id": "12.00-33f7437ed07b", "tag": "other"}
+{"id": "12.00-21ec7c4033ea", "tag": "other"}
+{"id": "12.00-73e038080588", "tag": "other"}
+{"id": "12.00-b2873c7e10ce", "tag": "bug fix"}
+{"id": "11.11-11ede42555ed", "tag": "bug fix"}
+{"id": "11.11-b64d8d0be638", "tag": "bug fix"}
+{"id": "11.11-903e5216fa98", "tag": "bug fix"}
+{"id": "11.10-d1c5189848a3", "tag": "other"}
+{"id": "11.10-8db0c9dac9ec", "tag": "other"}
+{"id": "11.09-7bb940232dca", "tag": "bug fix"}
+{"id": "11.09-287246228c38", "tag": "bug fix"}
+{"id": "11.09-50422c4a8631", "tag": "bug fix"}
+{"id": "11.09-1c81ec79d701", "tag": "bug fix"}
+{"id": "11.09-9cb7a1b93a9a", "tag": "bug fix"}
+{"id": "11.09-4df5c323d999", "tag": "bug fix"}
+{"id": "11.09-84d268f2ae03", "tag": "bug fix"}
+{"id": "11.08-e2b190feee43", "tag": "other"}
+{"id": "11.08-3d40a592a428", "tag": "nerf"}
+{"id": "11.08-c37810cdc7d5", "tag": "nerf"}
+{"id": "11.08-ed600253ff04", "tag": "other"}
+{"id": "11.08-b6493d53c408", "tag": "nerf"}
+{"id": "11.08-ca5dd113980f", "tag": "nerf"}
+{"id": "11.08-75a25b175392", "tag": "nerf"}
+{"id": "11.08-dde7feb5b5df", "tag": "nerf"}
+{"id": "11.08-d997beefb5f2", "tag": "other"}
+{"id": "11.08-1954a5b67d89", "tag": "other"}
+{"id": "11.08-f259eb62ae9a", "tag": "buff"}
+{"id": "11.08-97a5e13d506a", "tag": "other"}
+{"id": "11.08-a3aea4de248e", "tag": "other"}
+{"id": "11.07b-154565672ec3", "tag": "other"}
+{"id": "11.07-13ef0c77f8d1", "tag": "other"}
+{"id": "11.07-d2de56e93dab", "tag": "other"}
+{"id": "11.07-0bf47cee49ff", "tag": "other"}
+{"id": "11.06-e0b6cba3ad95", "tag": "other"}
+{"id": "11.05-9fceb1d54a1c", "tag": "bug fix"}
+{"id": "11.04-0bb625ec90aa", "tag": "buff"}
+{"id": "11.04-aba9883fa8dd", "tag": "bug fix"}
+{"id": "11.04-84254dd72384", "tag": "other"}
+{"id": "11.02-3d6efd33d6a8", "tag": "other"}
+{"id": "11.02-0c5ea844485b", "tag": "bug fix"}
+{"id": "11.00-79b0a6f32c00", "tag": "buff"}
+{"id": "11.00-6b504045cea1", "tag": "buff"}
+{"id": "11.00-93d3f5317e3c", "tag": "other"}
+{"id": "11.00-6d5d859d49cb", "tag": "bug fix"}
+{"id": "10.10-d55c68831ac8", "tag": "bug fix"}
+{"id": "10.10-5bdfdf88c7e0", "tag": "other"}
+{"id": "10.10-570dab7e01a2", "tag": "other"}
+{"id": "10.09-8edfa30bf3b5", "tag": "buff"}
+{"id": "10.09-99d11d4207e5", "tag": "bug fix"}
+{"id": "10.08-9102f094e9a8", "tag": "other"}
+{"id": "10.08-0be629e89bf4", "tag": "other"}
+{"id": "10.08-9a88a2691b8b", "tag": "other"}
+{"id": "10.08-e1ec51bb3711", "tag": "other"}
+{"id": "10.08-46a0c0f0dc9a", "tag": "other"}
+{"id": "10.08-8a5228536ab7", "tag": "bug fix"}
+{"id": "10.08-9d942518ec76", "tag": "bug fix"}
+{"id": "10.06-141aba8c1718", "tag": "buff"}
+{"id": "10.06-cdf6d2b59796", "tag": "other"}
+{"id": "10.06-d1af691c8438", "tag": "bug fix"}
+{"id": "10.06-c1214954324e", "tag": "bug fix"}
+{"id": "10.06-eb47e4b46e8f", "tag": "bug fix"}
+{"id": "10.05-8821a124af18", "tag": "bug fix"}
+{"id": "10.04-9b691f0815a0", "tag": "other"}
+{"id": "10.04-a73bad648e17", "tag": "other"}
+{"id": "10.04-78da2f724426", "tag": "bug fix"}
+{"id": "10.04-5c096c2f9f95", "tag": "buff"}
+{"id": "10.02-63b95c90927a", "tag": "bug fix"}
+{"id": "10.02-bd40b49b2f19", "tag": "bug fix"}
+{"id": "10.02-7ece87b418ce", "tag": "other"}
+{"id": "10.02-0fefa99c1cef", "tag": "bug fix"}
+{"id": "10.00-788d7ac476bd", "tag": "bug fix"}
+{"id": "10.00-db66f090c619", "tag": "other"}
+{"id": "10.00-0c3a711f5256", "tag": "other"}
+{"id": "9.11-380fa29dcb48", "tag": "other"}
+{"id": "9.10-7eb2a59ddf54", "tag": "buff"}
+{"id": "9.10-c41de4aa31dd", "tag": "buff"}
+{"id": "9.10-b090b4c68a14", "tag": "other"}
+{"id": "9.10-d12813dd6b1a", "tag": "other"}
+{"id": "9.09-e2a1e8fc001e", "tag": "bug fix"}
+{"id": "9.08-9ff1806eb199", "tag": "other"}
+{"id": "9.08-334fa71421b1", "tag": "other"}
+{"id": "9.08-afa3d202f5db", "tag": "other"}
+{"id": "9.08-1b2475a4972c", "tag": "other"}
+{"id": "9.08-9b3e5a7ca2bc", "tag": "other"}
+{"id": "9.07-6cfb55f3c401", "tag": "bug fix"}
+{"id": "9.06-6ce0a1959a54", "tag": "other"}
+{"id": "9.06-4c64af6b5200", "tag": "other"}
+{"id": "9.06-19404fea32ce", "tag": "bug fix"}
+{"id": "9.06-9fd2047ea154", "tag": "other"}
+{"id": "9.06-32002facde3f", "tag": "other"}
+{"id": "9.05-7b8061ea7212", "tag": "nerf"}
+{"id": "9.05-ed829c9ca039", "tag": "bug fix"}
+{"id": "9.05-c98e2c43b322", "tag": "bug fix"}
+{"id": "9.04-a2933e9a52b9", "tag": "other"}
+{"id": "9.04-f33527aa07e2", "tag": "other"}
+{"id": "9.04-43d14d4a80de", "tag": "bug fix"}
+{"id": "9.04-b72c4e84ca9d", "tag": "bug fix"}
+{"id": "9.03-b3a3a4025cdb", "tag": "bug fix"}
+{"id": "9.03-d85917fda3f0", "tag": "bug fix"}
+{"id": "9.03-e4ea7d4962d8", "tag": "bug fix"}
+{"id": "9.02-6c6d0b3e53f8", "tag": "bug fix"}
+{"id": "9.02-c1071984069d", "tag": "bug fix"}
+{"id": "9.02-b978606666d4", "tag": "bug fix"}
+{"id": "9.02-a6454317e899", "tag": "bug fix"}
+{"id": "9.01-457ec80e051f", "tag": "other"}
+{"id": "9.01-c6b0893d7cee", "tag": "bug fix"}
+{"id": "9.01-c477cd30d6b4", "tag": "bug fix"}
+{"id": "9.01-07eaa0ca924c", "tag": "bug fix"}
+{"id": "9.01-1090c4615519", "tag": "other"}
+{"id": "9.01-79c3ff1056cc", "tag": "other"}
+{"id": "9.01-b49ed81f5d51", "tag": "bug fix"}
+{"id": "9.00-1f4456e5c780", "tag": "other"}
+{"id": "9.00-19361b7d1d52", "tag": "bug fix"}
+{"id": "9.00-b619a18098ee", "tag": "bug fix"}
+{"id": "9.00-f2c4492d16c0", "tag": "bug fix"}
+{"id": "9.00-b10a77baab64", "tag": "other"}
+{"id": "8.11-82a7d34937bd", "tag": "nerf"}
+{"id": "8.11-ffba9ead9ae0", "tag": "other"}
+{"id": "8.11-b1075d590d73", "tag": "other"}
+{"id": "8.11-00f9c38b3af6", "tag": "other"}
+{"id": "8.11-596977cac70c", "tag": "other"}
+{"id": "8.11-91e25b8434cb", "tag": "other"}
+{"id": "8.11-152e9a59df10", "tag": "bug fix"}
+{"id": "8.10-2e74ac9fb65a", "tag": "other"}
+{"id": "8.09-ddfdc83a1d28", "tag": "other"}
+{"id": "8.09-d4a550989418", "tag": "bug fix"}
+{"id": "8.08-d5e2d6923c1a", "tag": "nerf"}
+{"id": "8.08-e49dadfb727f", "tag": "other"}
+{"id": "8.08-232e5c18b404", "tag": "bug fix"}
+{"id": "8.07-f7b38ee86257", "tag": "other"}
+{"id": "8.07-e520f67c46ca", "tag": "bug fix"}
+{"id": "8.04-0bcc4c9084dd", "tag": "bug fix"}
+{"id": "8.04-29049a959811", "tag": "other"}
+{"id": "8.03-cd84b83df6e5", "tag": "bug fix"}
+{"id": "8.02-f4e0752fcbf7", "tag": "other"}
+{"id": "8.01-f9c634f1e8e2", "tag": "buff"}
+{"id": "8.01-f08be7bd9375", "tag": "bug fix"}
+{"id": "8.00-9bcacc6eeba6", "tag": "other"}
+{"id": "8.00-ea2393362326", "tag": "other"}
+{"id": "8.00-3838411dacb8", "tag": "other"}
+{"id": "8.00-acfb58e2b911", "tag": "other"}
+{"id": "7.12-8e979b0bffce", "tag": "buff"}
+{"id": "7.09-4cd6ac27fa2e", "tag": "nerf"}
+{"id": "7.09-5272b5a1d417", "tag": "other"}
+{"id": "7.09-b668f03c7e86", "tag": "other"}
+{"id": "7.08-03fd9dc143dd", "tag": "other"}
+{"id": "7.08-25660efd9273", "tag": "other"}
+{"id": "7.08-93732b8733b9", "tag": "bug fix"}
+{"id": "7.07-a7ccc43397e0", "tag": "other"}
+{"id": "7.06-2faacf02454b", "tag": "bug fix"}
+{"id": "7.05-89fd64713776", "tag": "bug fix"}
+{"id": "7.05-076b80f27b61", "tag": "bug fix"}
+{"id": "7.04-017a1ca1cedb", "tag": "nerf"}
+{"id": "7.04-295823db366b", "tag": "nerf"}
+{"id": "7.04-aaa623b8d55b", "tag": "bug fix"}
+{"id": "7.03-86985fa1b068", "tag": "other"}
+{"id": "7.02-44c65c26b105", "tag": "bug fix"}
+{"id": "7.02-a6c164d0b216", "tag": "bug fix"}
+{"id": "7.00-21b73d790630", "tag": "bug fix"}
+{"id": "7.00-bb34ac68a57c", "tag": "bug fix"}
+{"id": "6.11-4396f4b17766", "tag": "other"}
+{"id": "6.11-992c29910d2a", "tag": "nerf"}
+{"id": "6.11-bfbed071378c", "tag": "nerf"}
+{"id": "6.11-e3944da520cc", "tag": "bug fix"}
+{"id": "6.10-b8156ecddddc", "tag": "other"}
+{"id": "6.10-abf4ad40e296", "tag": "other"}
+{"id": "6.10-05680dde028f", "tag": "bug fix"}
+{"id": "6.08-95fa8e1737a4", "tag": "nerf"}
+{"id": "6.08-d85ea77f59af", "tag": "buff"}
+{"id": "6.08-9cdd04bd2534", "tag": "other"}
+{"id": "6.08-6ab4b19a33e1", "tag": "other"}
+{"id": "6.08-9cd61680f845", "tag": "other"}
+{"id": "6.08-d8245fe85c4b", "tag": "other"}
+{"id": "6.05-4e03f3010635", "tag": "bug fix"}
+{"id": "6.05-f074e2fce9a2", "tag": "bug fix"}
+{"id": "6.03-33c1429208eb", "tag": "other"}
+{"id": "6.03-8413efc98e7c", "tag": "other"}
+{"id": "6.02-4f1e25a007fc", "tag": "bug fix"}
+{"id": "6.01-e354afd95d12", "tag": "bug fix"}
+{"id": "6.00-4f87f249e216", "tag": "other"}
+{"id": "6.00-8f89798e5730", "tag": "other"}
+{"id": "6.00-f1b3fad335aa", "tag": "other"}
+{"id": "6.00-6ec2379835fd", "tag": "other"}
+{"id": "6.00-833fc3ef720c", "tag": "other"}
+{"id": "6.00-2342c810d7c8", "tag": "bug fix"}
+{"id": "6.00-22f00f394794", "tag": "bug fix"}
+{"id": "5.12-fd3fba639f03", "tag": "buff"}
+{"id": "5.12-219c4d4f3372", "tag": "buff"}
+{"id": "5.12-1168f3eeefd6", "tag": "buff"}
+{"id": "5.12-11f60296fbcd", "tag": "buff"}
+{"id": "5.12-4d03866a7486", "tag": "buff"}
+{"id": "5.12-b78a47bdcf7e", "tag": "buff"}
+{"id": "5.12-d781c089366e", "tag": "buff"}
+{"id": "5.12-41ad71ea64ad", "tag": "buff"}
+{"id": "5.12-9484c9aa8fdd", "tag": "buff"}
+{"id": "5.12-9d63f0f0d44b", "tag": "buff"}
+{"id": "5.12-d05272b9613a", "tag": "nerf"}
+{"id": "5.12-e03bf0c7ee51", "tag": "other"}
+{"id": "5.10-942be8b48da6", "tag": "bug fix"}
+{"id": "5.09-36c5795d8e1e", "tag": "bug fix"}
+{"id": "5.08-bc0a60a5ae2d", "tag": "other"}
+{"id": "5.07-ed789bf3a3bb", "tag": "other"}
+{"id": "5.06-5186cdafb594", "tag": "other"}
+{"id": "5.06-c0f621bb206c", "tag": "other"}
+{"id": "5.06-1ae332fc7f01", "tag": "other"}
+{"id": "5.06-1b83c13b940d", "tag": "bug fix"}
+{"id": "5.03-779082538e7d", "tag": "nerf"}
+{"id": "5.01-803ca8705df2", "tag": "buff"}
+{"id": "5.01-78e5a849f4ce", "tag": "bug fix"}
+{"id": "5.01-768a18a89686", "tag": "bug fix"}
+{"id": "5.00-d097e80677d1", "tag": "other"}
+{"id": "4.11-ac4c264eb225", "tag": "other"}
+{"id": "4.11-cc0bcb54d4ad", "tag": "other"}
+{"id": "4.11-79b1cb1c7bf2", "tag": "bug fix"}
+{"id": "4.11-edc2deb14ebd", "tag": "bug fix"}
+{"id": "4.10-5f355be60df8", "tag": "other"}
+{"id": "4.10-00656c8a7a1a", "tag": "bug fix"}
+{"id": "4.09-7f22e46d9f83", "tag": "other"}
+{"id": "4.08-2a2c835a1aa3", "tag": "buff"}
+{"id": "4.04-77713a239d1f", "tag": "other"}
+{"id": "4.04-71eb499ccb0b", "tag": "nerf"}
+{"id": "4.04-ab5539ef2748", "tag": "nerf"}
+{"id": "4.04-573e768b78b3", "tag": "other"}
+{"id": "4.04-7c7a2ed495cc", "tag": "buff"}
+{"id": "4.04-8fdebd2db7d1", "tag": "other"}
+{"id": "4.04-0e19cc1c9976", "tag": "other"}
+{"id": "4.04-1fa6dd7e0b49", "tag": "other"}
+{"id": "4.04-fe8284f30363", "tag": "bug fix"}
+{"id": "4.01-d19d0812e1e9", "tag": "buff"}
+{"id": "4.01-9110f43a72b4", "tag": "bug fix"}
+{"id": "4.00-a5c225752556", "tag": "other"}
+{"id": "3.12-026ec16517cf", "tag": "other"}
+{"id": "3.12-56f2059b3af3", "tag": "other"}
+{"id": "3.10-1265c5c6432b", "tag": "other"}
+{"id": "3.10-26d88ba518c4", "tag": "bug fix"}
+{"id": "3.09-888d9dcf5c03", "tag": "bug fix"}
+{"id": "3.09-c495dfc8ba73", "tag": "bug fix"}
+{"id": "3.07-b872d7da362f", "tag": "other"}
+{"id": "3.06-66c19e077932", "tag": "nerf"}
+{"id": "3.04-ee1bab7cebc5", "tag": "other"}
+{"id": "3.04-5a9dd3333cb4", "tag": "bug fix"}
+{"id": "3.04-24e24f0c332b", "tag": "bug fix"}
+{"id": "3.04-849a56a6329f", "tag": "bug fix"}
+{"id": "3.04-5c2cb678605c", "tag": "bug fix"}
+{"id": "3.03-1240989bdccb", "tag": "other"}
+{"id": "3.03-a1f3495f44e8", "tag": "other"}
+{"id": "3.03-7c5e94416e2f", "tag": "other"}
+{"id": "3.03-ee8eedb6df1c", "tag": "other"}
+{"id": "3.03-a2d95a4a1521", "tag": "bug fix"}
+{"id": "3.02-1fe6fa731bf3", "tag": "bug fix"}
+{"id": "3.00-a62059158326", "tag": "buff"}
+{"id": "3.00-ffcc24ed7dbf", "tag": "nerf"}
+{"id": "3.00-47bb20d66a34", "tag": "nerf"}
+{"id": "3.00-03aa358585fe", "tag": "nerf"}
+{"id": "3.00-ab8e973953af", "tag": "nerf"}
+{"id": "3.00-5f337ae3adb7", "tag": "other"}
+{"id": "3.00-48d88674a25f", "tag": "other"}
+{"id": "3.00-b77e169e491e", "tag": "other"}
+{"id": "3.00-0a79aa9590c4", "tag": "other"}
+{"id": "3.00-6a4cb954027f", "tag": "bug fix"}
+{"id": "2.09-415b4f18f85d", "tag": "other"}
+{"id": "2.09-ff8eab29596d", "tag": "other"}
+{"id": "2.09-5a4eb36aab36", "tag": "bug fix"}
+{"id": "2.09-bc9dc0adbae4", "tag": "bug fix"}
+{"id": "2.08-0e5b2199c4b3", "tag": "other"}
+{"id": "2.08-b12763cbbd78", "tag": "bug fix"}
+{"id": "2.07-d487f6410dff", "tag": "bug fix"}
+{"id": "2.07-96d1c48f29b4", "tag": "bug fix"}
+{"id": "2.06-996ff29f76f2", "tag": "other"}
+{"id": "2.06-32b571a4d45d", "tag": "bug fix"}
+{"id": "2.05-ff6ab7fcd67c", "tag": "other"}
+{"id": "2.05-2182ff7eca40", "tag": "bug fix"}
+{"id": "2.05-5fdc8b185d28", "tag": "bug fix"}
+{"id": "2.04-0474e7eaafbd", "tag": "other"}
+{"id": "2.04-fc362d45986d", "tag": "other"}
+{"id": "2.04-bb9cf7a659b3", "tag": "bug fix"}
+{"id": "2.04-eaf28e8eeab2", "tag": "bug fix"}
+{"id": "2.04-9fe4512cd5da", "tag": "bug fix"}
+{"id": "2.03-9b32bbe3c0dd", "tag": "buff"}
+{"id": "2.03-fec7300268f7", "tag": "nerf"}
+{"id": "2.03-6037b8a2f4b9", "tag": "other"}
+{"id": "2.03-14007dee6a42", "tag": "bug fix"}
+{"id": "2.03-6f7beda5c9a3", "tag": "bug fix"}
+{"id": "2.02-ec7c700fb0d7", "tag": "other"}
+{"id": "2.02-5fda50e0ca57", "tag": "other"}
+{"id": "2.02-eba9bc099959", "tag": "other"}
+{"id": "2.02-2c35a4758744", "tag": "bug fix"}
+{"id": "2.02-d78ca38085a4", "tag": "bug fix"}
+{"id": "2.00-ffb912d79900", "tag": "nerf"}
+{"id": "2.00-e7d8472f58c7", "tag": "other"}
+{"id": "1.14-400f4f9bd534", "tag": "other"}
+{"id": "1.14-8e66d7d1effc", "tag": "other"}
+{"id": "1.14-7ad56f20e47f", "tag": "other"}
+{"id": "1.14-020283942b4c", "tag": "other"}
+{"id": "1.12-63584f03de96", "tag": "bug fix"}
+{"id": "1.12-6ae467b04b73", "tag": "other"}
+{"id": "1.11-54544e6c38bd", "tag": "buff"}
+{"id": "1.10-9dbc11b441a6", "tag": "other"}
+{"id": "1.10-743794d0f9fa", "tag": "other"}
+{"id": "1.10-8f68c43460c4", "tag": "other"}
+{"id": "1.10-5923c240f235", "tag": "other"}
+{"id": "1.09-dfe1bb57911e", "tag": "buff"}
+{"id": "1.09-c4e5c50baecf", "tag": "other"}
+{"id": "1.09-92dbbb14b851", "tag": "bug fix"}
+{"id": "1.08-648f46843170", "tag": "buff"}
+{"id": "1.08-15d6e5a5ae1e", "tag": "buff"}
+{"id": "1.08-033013f0d947", "tag": "other"}
+{"id": "1.07-aa6c85afc668", "tag": "nerf"}
+{"id": "1.07-c6b6d9c4dbba", "tag": "other"}
+{"id": "1.07-a3cbf6aa7e59", "tag": "nerf"}
+{"id": "1.07-e81b4dcb1955", "tag": "other"}
+{"id": "1.07-a4509056a0d4", "tag": "other"}
+{"id": "1.07-70016c5d5588", "tag": "other"}
+{"id": "1.06-854e48c060a2", "tag": "bug fix"}
+{"id": "1.06-76b57dcb349c", "tag": "bug fix"}
+{"id": "1.05-64a60d985655", "tag": "other"}
+{"id": "1.05-031b1a2829c6", "tag": "other"}
+{"id": "1.05-a0cb32e7955f", "tag": "nerf"}
+{"id": "1.05-9e964a4ffd55", "tag": "other"}
+{"id": "1.05-09ce63cb5db9", "tag": "other"}
+{"id": "1.05-e814bcf67d79", "tag": "bug fix"}
+{"id": "1.05-64ad0b73cb15", "tag": "bug fix"}
+{"id": "1.05-b564a18de2cf", "tag": "bug fix"}
+{"id": "1.04-e8f07eae4614", "tag": "buff"}
+{"id": "1.04-f8bff134bdcd", "tag": "other"}
+{"id": "1.03-806a6c72f91a", "tag": "other"}
+{"id": "1.03-46d042e91541", "tag": "other"}
+{"id": "1.02-0f999ec18f77", "tag": "other"}
+{"id": "1.02-fa8811c5038a", "tag": "other"}
+{"id": "1.02-f124a64e5126", "tag": "other"}
+{"id": "1.02-575ca90a85bf", "tag": "bug fix"}
+{"id": "1.02-242db6da6e19", "tag": "bug fix"}
+{"id": "1.02-c2187137ebf2", "tag": "other"}
+{"id": "1.01-fe3467e9c258", "tag": "other"}
+{"id": "1.01-ba0aaf6a3dd4", "tag": "other"}
+{"id": "1.01-7ded72a59369", "tag": "other"}
+{"id": "1.01-713617851722", "tag": "other"}
+{"id": "1.01-5172341acfbf", "tag": "bug fix"}
+{"id": "1.00-8c0640c46cd6", "tag": "nerf"}
+{"id": "1.00-71a0a2aa50ac", "tag": "other"}
+{"id": "1.00-04d1d1a13804", "tag": "other"}
+{"id": "1.00-233649af7a7f", "tag": "other"}
+{"id": "1.00-67778dc3ec95", "tag": "other"}
+{"id": "1.00-c914e72a4caa", "tag": "other"}
+{"id": "1.00-5429524e06c6", "tag": "other"}
+{"id": "1.00-bf3c40a04244", "tag": "other"}
+{"id": "1.00-accf88cb8cf9", "tag": "bug fix"}
+{"id": "1.00-f6dbdb4840e5", "tag": "bug fix"}
+{"id": "1.00-22cb12e3445b", "tag": "bug fix"}
+{"id": "1.00-27272510abc4", "tag": "bug fix"}
+{"id": "1.00-28f976da69de", "tag": "bug fix"}
+{"id": "1.00-5ad864094aa9", "tag": "bug fix"}
+{"id": "1.00-06cbd8f6eb30", "tag": "bug fix"}
+{"id": "0.50-8c7555182bc2", "tag": "buff"}
+{"id": "0.50-667b288e9c75", "tag": "nerf"}
+{"id": "0.50-671290f0cab1", "tag": "other"}
+{"id": "0.50-527569e0815f", "tag": "other"}
+{"id": "0.50-063ad46ee215", "tag": "other"}
+{"id": "0.50-3852241803f1", "tag": "other"}
+{"id": "0.50-4a15064cde09", "tag": "other"}
+{"id": "0.50-31c3e562b335", "tag": "bug fix"}
+{"id": "0.50-a7d6da80512b", "tag": "bug fix"}
+{"id": "0.50-58b9d134ae3a", "tag": "bug fix"}
+{"id": "0.50-bdc5c5be126c", "tag": "bug fix"}
+{"id": "0.49-eadd44cfc412", "tag": "bug fix"}
+{"id": "0.49-65bde5836bb5", "tag": "bug fix"}
+{"id": "0.49-e27fda40ccdb", "tag": "other"}
+{"id": "0.49-353913884413", "tag": "bug fix"}
+{"id": "0.49-6ba6025bc2d9", "tag": "bug fix"}
+{"id": "0.47-49406f7de49a", "tag": "bug fix"}

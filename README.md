@@ -81,11 +81,16 @@ Trained on 4,650 changes and tested on 517 that neither model saw:
 
 ## Deploy
 
+It runs on an AWS EC2 server (Ubuntu) in a Docker container. The server sets itself up from this user data:
+
 ```bash
-./scripts/deploy_aws.sh <server-ip> <key.pem>
+#!/bin/bash
+git clone https://github.com/BoBomanUltra/patch-oracle /opt/patch-oracle
+/opt/patch-oracle/scripts/server_setup.sh
 ```
 
-This builds the Docker image on an Ubuntu EC2 server and starts it on port 80.
+That builds the image and the database, then starts the app on port 80. To add the Claude API key,
+connect to the server and run `set-key`.
 
 ## Limits
 
