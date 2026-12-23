@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch Oracle</title>
+<style>
+  :root { --black:#0d0d0e; --panel:#19191b; --line:#38383c; --grey:#a3a3a8; --white:#f4f4f4; --red:#ff4655; --dark-red:#7d1f28 }
+  * { box-sizing:border-box; border-radius:0 }
+  body { margin:0; background:var(--black); color:var(--white); font:16px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif }
+  main { max-width:860px; margin:0 auto; padding:48px 20px 80px }
+  h1 { margin:0; font-size:clamp(44px, 9vw, 84px); line-height:.95; font-weight:800; letter-spacing:-.035em }
+  h1 b { color:var(--red) }
+  .lead { margin:14px 0 32px; color:var(--grey) }
+  button { font:inherit; cursor:pointer }
+  form { display:flex }
+  input { flex:1; min-width:0; height:60px; padding:0 18px; font:inherit; font-size:18px; color:var(--white); background:var(--panel); border:2px solid var(--line); border-right:0 }
+  input::placeholder { color:var(--grey) }
+  input:focus { outline:0; border-color:var(--red) }
+  #go { width:120px; height:60px; border:0; background:var(--red); color:var(--black); font-size:18px; font-weight:700; clip-path:polygon(0 0, 100% 0, 100% 72%, 86% 100%, 0 100%) }
+  #go:hover { background:var(--white) }
+  #go:disabled { background:var(--line); color:var(--grey); cursor:wait }
+  button:focus-visible, a:focus-visible { outline:2px solid var(--white); outline-offset:-4px }
+  #try { display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:12px }
+  #try button { padding:6px 0; border:0; background:none; color:var(--grey); text-align:left }
+  #try button:hover { color:var(--red) }
+  #answer { margin:40px 0 0; padding-left:20px; border-left:6px solid var(--red); font-size:21px; line-height:1.45; white-space:pre-wrap }
+  #answer:empty, #note:empty { display:none }
+  #answer.wait { border-color:var(--line); color:var(--grey) }
+  #answer.bad { border-color:var(--dark-red) }
+  #note { margin:10px 0 0 26px; color:var(--grey) }
+  h2 { margin:44px 0 0; padding-bottom:10px; border-bottom:2px solid var(--white); font-size:17px }
+  ol { list-style:none; margin:0; padding:0 }
+  li { display:grid; grid-template-columns:104px 84px 1fr; gap:16px; padding:16px 0; border-bottom:1px solid var(--line) }
+  li a { color:var(--white); font-size:22px; font-weight:800; line-height:1.1; text-decoration:none }
+  li a:hover { color:var(--red) }
+  time { display:block; margin-top:4px; color:var(--grey); font-size:14px; font-weight:400 }
+  .tag { justify-self:start; align-self:start; padding:2px 8px; font-size:14px; font-weight:700; border:2px solid var(--line); color:var(--grey) }
+  .buff { background:var(--white); border-color:var(--white); color:var(--black) }
+  .nerf { background:var(--red); border-color:var(--red); color:var(--black) }
+  li p { margin:0; overflow-wrap:anywhere }
+  @media (max-width:560px) { #go { width:84px } li { grid-template-columns:1fr auto } li p { grid-column:1 / -1 } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Patch <b>Oracle</b></h1>
+  <p class="lead">Every VALORANT patch since 2020. Every answer names its patch.</p>
+  <form id="form">
+    <input id="question" aria-label="Your question" placeholder="When was Chamber last buffed?" minlength="3" maxlength="300" autocomplete="off" required>
+    <button id="go">Ask</button>
+  </form>
+  <div id="try">
+    <button type="button">When was Chamber last buffed?</button>
+    <button type="button">How long does Yoru's Gatecrash last?</button>
+    <button type="button">Latest Jett nerfs</button>
+  </div>
+  <div aria-live="polite">
+    <p id="answer"></p>
+    <p id="note"></p>
+  </div>
+  <section id="found" hidden><h2 id="heading">Patch notes used</h2><ol id="sources"></ol></section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const make = (tag, text, cls = '') => Object.assign(document.createElement(tag), { textContent: text, className: cls });
+
+function show(text, cls = '') { $('answer').textContent = text; $('answer').className = cls; }
+
+function row(s) {
+  const li = document.createElement('li');
+  const link = make('a', s.patch);
+  link.href = s.url; link.target = '_blank'; link.rel = 'noopener';
+  link.setAttribute('aria-label', 'Patch ' + s.patch);
+  link.append(make('time', s.released));
+  const tag = s.tag && s.tag !== 'other' ? make('span', s.tag, 'tag ' + s.tag.split(' ')[0]) : make('span', '');
+  li.append(link, tag, make('p', s.text));
+  return li;
+}
+
+$('try').addEventListener('click', e => {
+  if (e.target.tagName !== 'BUTTON') return;
+  $('question').value = e.target.textContent;
+  $('form').requestSubmit();
+});
+
+$('form').addEventListener('submit', async e => {
+  e.preventDefault();
+  if ($('go').disabled) return;
+  $('go').disabled = true; $('found').hidden = true; $('note').textContent = '';
+  show('Reading the patch notes...', 'wait');
+  try {
+    const r = await fetch('/ask', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question: $('question').value }) });
+    const data = await r.json();
+    if (!r.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Please ask a question of 3 to 300 characters.');
+    show(data.answer);
+    $('note').textContent = data.cached ? 'Saved answer from earlier.' : '';
+    const used = data.sources.filter(s => data.answer.includes(`[Patch ${s.patch}]`));
+    $('heading').textContent = used.length ? 'Patch notes used' : 'Closest patch notes';
+    $('sources').replaceChildren(...(used.length ? used : data.sources).map(row));
+    $('found').hidden = !data.sources.length;
+  } catch (err) { show(err.message, 'bad'); }
+  $('go').disabled = false;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+*
+!requirements.txt
+!patch_oracle
+!chroma_db_v2
+**/__pycache__

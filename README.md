@@ -1,77 +1,88 @@
 # Patch Oracle
 
-A retrieval-augmented question answering system over VALORANT patch notes. Ask a
-natural-language question and get an answer drawn only from the actual patch notes,
-with every change cited to its patch version — or an explicit "I don't know" when the
-notes don't cover it.
+Ask a question about VALORANT patch notes and get an answer that cites the patch it came from.
+If the notes don't cover it, the app says "I don't know" instead of guessing.
 
-## Why
-
-Large language models answer confidently even when they are wrong. Patch Oracle is a
-small, honest RAG pipeline built to explore the opposite: a system that only answers
-from retrieved source text, cites where each claim came from, and refuses when it has
-no grounding. The domain (game patch notes) is deliberately keyword-resistant —
-"when did they nerf Yoru's dash?" shares almost no words with the note that answers it,
-so plain keyword search fails and semantic retrieval is genuinely needed.
+Patch notes are hard for keyword search: "when did they nerf Yoru's dash?" shares almost no words
+with the note that answers it. So the app searches by meaning, then asks Claude to answer using only
+what it found. This is called retrieval-augmented generation (RAG).
 
 ## How it works
 
-1. **Chunking** (`loader.py`) — patch notes are split into one chunk per change, and
-   each chunk is tagged with the patch version it came from (parsed from the filename).
-2. **Embedding & storage** (`embed.py`) — chunks are embedded and stored in a
-   persistent ChromaDB collection, with the patch version kept as metadata. Stable,
-   patch-scoped IDs plus upsert allow re-running without duplicating data.
-3. **Retrieval** (`search.py`) — a question is embedded and the nearest chunks are
-   returned by cosine distance (top-K).
-4. **Grounded generation** (`answer.py`) — the retrieved chunks, the question, and a
-   grounding instruction are sent to the Claude API. The model must answer only from
-   the chunks, cite the patch number for every change, prefer newer patches on
-   conflict, and return "I don't know" otherwise.
-5. **Logging** — every request (question, retrieved chunks, distances, and answer) is
-   appended to a JSONL log for replay and auditing.
-
-## Design notes
-
-- **Lineage** is real: each chunk stores its patch version as metadata, and answers
-  cite it. **Conflict resolution** is prompt-instructed rather than deterministic code —
-  the retrieved chunks carry their versions and the model is told to prefer the newest.
-- The **validation gate** is a grounding instruction, not a separate classifier. It is
-  simple but effective: asked about an agent absent from the notes, the system refuses
-  rather than inventing a change.
-- The embedding model (`all-MiniLM-L6-v2`) is bundled with ChromaDB and runs locally.
-  ChromaDB itself is not a model — it stores vectors and computes distances. The
-  learned component is the embedding model; the retrieval is mechanical.
-
-## Stack
-
-- Python
-- ChromaDB (vector store + bundled embedding model)
-- Claude API (grounded answer generation)
-
-## Running it
-
-```bash
-# install
-pip install chromadb anthropic python-dotenv
-
-# set your key in a .env file (never commit this)
-# ANTHROPIC_API_KEY=your_key_here
-
-# build the vector store once (re-run when patch notes change)
-python embed.py
-
-# ask a question (edit the question in main(), or wire up your own input)
-python answer.py
+```
+Riot's site -> fetch.py -> parse.py -> schemas.py -> store.py -> ChromaDB
+               download    split up    validate      upsert         |
+                                                                    v
+      web page <- api.py (cache, rate limit) <- answer.py <- search.py
+                                                Claude        top 15 changes
 ```
 
-Patch notes live as `.txt` files in `Planning/`, one file per patch, named like
-`patch1301.txt`. The digits after `patch` become the version tag.
+| File | Job |
+|---|---|
+| `fetch.py` | Downloads every patch notes page. Retries server errors. Keeps a local copy. |
+| `parse.py` | Splits a page into single changes, each with its agent and ability. |
+| `schemas.py` | Pydantic rules. Bad records go to `data/rejected.jsonl`, not the database. |
+| `store.py` | Saves changes under IDs made from their content, so a re-run never duplicates. |
+| `search.py` | Finds the 15 best changes by meaning, shared words and date. Filters first if you name an agent, weapon, map or patch, or ask about buffs, nerfs or bug fixes. |
+| `answer.py` | Asks Claude, checks that every cited patch was really retrieved, and logs the request. |
+| `api.py` | FastAPI endpoints, a one-hour answer cache, and a rate limit. |
+| `classifier.py` | Tags changes as buff, nerf, bug fix or other: DistilBERT against a simple baseline. |
 
-## Limitations
+## Run it
 
-- Retrieval is capped at top-K, so answers spanning many changes across patches can be
-  incomplete if K is too small.
-- Conflict handling relies on the model following the grounding instructions rather than
-  deterministic resolution in code.
-- Ingestion is currently from cleaned static text files; a fetch-and-parse stage would
-  be the natural next step.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+echo "ANTHROPIC_API_KEY=your_key_here" > .env   # skip if you already have a .env
+python -m patch_oracle.pipeline
+uvicorn patch_oracle.api:app
+```
+
+Then open http://localhost:8000. The API docs are at `/docs`.
+
+| Endpoint | What it does |
+|---|---|
+| `POST /ask` | Answers a question, with sources |
+| `GET /search?q=...` | Shows the matching changes, without using Claude |
+| `GET /patches/13.01` | Lists every change in one patch |
+| `GET /health` | Says whether the app and database are working |
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt -r requirements-ml.txt
+playwright install chromium
+pytest --cov --cov-fail-under=90
+python -m eval.recall          # search quality on a fixed set of 4 patches
+python -m eval.recall --full   # the same questions against the whole database
+```
+
+GitHub Actions runs all of these on every push, apart from `--full`. Claude is faked in tests, so they
+are free and give the same result every time.
+
+## Classifier
+
+```bash
+python -m patch_oracle.classifier label    # Claude labels every change that has no label yet
+python -m patch_oracle.classifier train    # train both models on 90%, score them on the other 10%
+python -m patch_oracle.classifier tag      # tag every stored change
+```
+
+The labels in `eval/labels.jsonl` were written by an LLM (Claude), not by hand.
+Scores are saved to `eval/classifier_results.json`.
+
+## Deploy
+
+```bash
+./scripts/deploy_aws.sh <server-ip> <key.pem>
+```
+
+This builds the Docker image on an Ubuntu EC2 server and starts it on port 80.
+
+## Limits
+
+- Only 15 changes are sent to Claude, so "list every change to X" can be incomplete.
+- Only bullet points are read. Changes written as paragraphs or tables are missed.
+- Trusting the newer patch when notes conflict is an instruction to Claude, not a rule in the code.
+- The cache and rate limit live in memory, so they reset on restart and assume one server process.

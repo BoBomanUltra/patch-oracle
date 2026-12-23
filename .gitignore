@@ -1,5 +1,13 @@
 .env
+.DS_Store
 __pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
 chroma_db/
+chroma_db_v2/
+data/
+models/
 log.jsonl
-.DS_store
+test-results/
