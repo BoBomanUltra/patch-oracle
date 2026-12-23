@@ -1,0 +1,12 @@
+{
+  "train": 4650,
+  "test": 517,
+  "baseline": {
+    "macro_f1": 0.844,
+    "accuracy": 0.892
+  },
+  "distilbert": {
+    "macro_f1": 0.893,
+    "accuracy": 0.93
+  }
+}

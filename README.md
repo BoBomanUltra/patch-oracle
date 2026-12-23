@@ -70,7 +70,14 @@ python -m patch_oracle.classifier tag      # tag every stored change
 ```
 
 The labels in `eval/labels.jsonl` were written by an LLM (Claude), not by hand.
-Scores are saved to `eval/classifier_results.json`.
+Trained on 4,650 changes and tested on 517 that neither model saw:
+
+| Model | Accuracy | Macro F1 |
+|---|---|---|
+| Baseline (TF-IDF + logistic regression) | 89.2% | 0.844 |
+| DistilBERT | **93.0%** | **0.893** |
+
+"Correct" here means matching Claude's label. Scores are saved to `eval/classifier_results.json`.
 
 ## Deploy
 
